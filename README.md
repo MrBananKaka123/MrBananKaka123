@@ -14,6 +14,10 @@ Anything else takes one script tag.
 
 [lomen-agent-plugin](https://github.com/MrBananKaka123/lomen-agent-plugin) lets Claude Code and Gemini CLI read your site's figures.
 
+### Get feedback on your website
+
+Send us your website and we email you what works and what we would change first. It's free, and you don't need to use Lomen: [send your website](https://lomenanalytics.com/website-feedback?utm_source=github&utm_medium=social&utm_campaign=social-posts&utm_content=profile).
+
 ### Open data
 
 [cookies-before-consent](https://github.com/MrBananKaka123/cookies-before-consent): how many cookies 431 popular websites set before you click anything.
